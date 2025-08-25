@@ -99,7 +99,7 @@ const LoginPage = () => {
                 />
               </svg>
             </div>
-            <h1 className="text-3xl font-bold text-white">M-Keeper</h1>
+            <h1 className="text-3xl font-bold text-white">M-Takwimu</h1>
           </div>
           <h2 className="mt-2 text-2xl font-extrabold text-white transform transition-all duration-500 delay-100">
             Sign in to your account
@@ -326,7 +326,7 @@ const LoginPage = () => {
 
         {/* Footer with Animation */}
         <div className="mt-8 text-center text-xs text-gray-500 transform transition-all duration-500 delay-900">
-          <p>© 2023 M-Keeper. All rights reserved.</p>
+          <p>© 2026 M-Takwimu. All rights reserved.</p>
           <p className="mt-1">
             <a
               href="#"
